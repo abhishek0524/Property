@@ -1,0 +1,37 @@
+{
+  "/Users/apple/Documents/REA_Products/Property/mobile-ios/Sources/KeystoneProperty/ViewModels/PostListingViewModel.swift" : {
+    "const-values" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/PostListingViewModel.swiftconstvalues",
+    "dependencies" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/PostListingViewModel.d",
+    "diagnostics" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/PostListingViewModel.dia",
+    "object" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/PostListingViewModel.o",
+    "swift-dependencies" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/PostListingViewModel.swiftdeps"
+  },
+  "/Users/apple/Documents/REA_Products/Property/mobile-ios/Sources/KeystoneProperty/ViewModels/PropertyDetailViewModel.swift" : {
+    "const-values" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/PropertyDetailViewModel.swiftconstvalues",
+    "dependencies" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/PropertyDetailViewModel.d",
+    "diagnostics" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/PropertyDetailViewModel.dia",
+    "object" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/PropertyDetailViewModel.o",
+    "swift-dependencies" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/PropertyDetailViewModel.swiftdeps"
+  },
+  "/Users/apple/Documents/REA_Products/Property/mobile-ios/Sources/KeystoneProperty/Views/ActivityMessagesView.swift" : {
+    "const-values" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/ActivityMessagesView.swiftconstvalues",
+    "dependencies" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/ActivityMessagesView.d",
+    "diagnostics" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/ActivityMessagesView.dia",
+    "object" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/ActivityMessagesView.o",
+    "swift-dependencies" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/ActivityMessagesView.swiftdeps"
+  },
+  "/Users/apple/Documents/REA_Products/Property/mobile-ios/Sources/KeystoneProperty/Views/AdminConsoleView.swift" : {
+    "const-values" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/AdminConsoleView.swiftconstvalues",
+    "dependencies" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/AdminConsoleView.d",
+    "diagnostics" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/AdminConsoleView.dia",
+    "object" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/AdminConsoleView.o",
+    "swift-dependencies" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/AdminConsoleView.swiftdeps"
+  },
+  "/Users/apple/Documents/REA_Products/Property/mobile-ios/Sources/KeystoneProperty/Views/DiscoveryView.swift" : {
+    "const-values" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/DiscoveryView.swiftconstvalues",
+    "dependencies" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/DiscoveryView.d",
+    "diagnostics" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/DiscoveryView.dia",
+    "object" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/DiscoveryView.o",
+    "swift-dependencies" : "/Users/apple/Documents/REA_Products/Property/mobile-ios/.build/out/Intermediates.noindex/KeystoneProperty.build/Debug/KeystoneProperty-t.build/Objects-normal/arm64/DiscoveryView.swiftdeps"
+  }
+}

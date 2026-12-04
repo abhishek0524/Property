@@ -1,0 +1,11 @@
+Target dependency graph (4 targets)
+Target 'AllIncludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'KeystonePropertyTests-product' in project 'KeystoneProperty'
+➜ Dependency on target 'KeystonePropertyTests-product' in project 'KeystoneProperty' via transitive dependency through 'KeystonePropertyTests-test-runner'
+➜ Explicit dependency on target 'KeystoneProperty-product' in project 'KeystoneProperty'
+➜ Explicit dependency on target 'KeystoneProperty' in project 'KeystoneProperty'
+Target 'KeystoneProperty-product' in project 'KeystoneProperty'
+➜ Explicit dependency on target 'KeystoneProperty' in project 'KeystoneProperty'
+Target 'KeystonePropertyTests-product' in project 'KeystoneProperty'
+➜ Explicit dependency on target 'KeystoneProperty' in project 'KeystoneProperty'
+Target 'KeystoneProperty' in project 'KeystoneProperty' (no dependencies)
